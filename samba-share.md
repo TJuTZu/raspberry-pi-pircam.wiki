@@ -26,4 +26,5 @@ At the end of file add
 ctrl-x ...
 
 Set sampa user (pi) & password
+
     sudo smbpasswd -a pi
