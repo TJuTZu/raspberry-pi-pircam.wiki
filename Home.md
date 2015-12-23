@@ -97,3 +97,20 @@ press ctril-x, Yes and Enter to save changes
 Test if everything works
 
     sudo python raspberry-pi-pircam-xlight.py
+
+### Make application start automatically on RPi startup
+
+Edit RC.local
+
+    sudo nano /etc/rc.local
+
+Before **exit 0** add 
+
+    # Start raspberry-pi-pircam.py
+    python /home/pi/raspberry-pi-pircam-master/raspberry-pi-pircam-xlight.py &
+
+and reboot
+
+    sudo reboot
+
+I am also using [[cron|crontab]] to update dynamic address periodically and samba share
