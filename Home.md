@@ -55,7 +55,7 @@ On configuration part 5 use your own settings.
 * 9: Advanced Options
  * A2: Hostname: raspcam
  * A4: SSH: Enable
-*  Finish - Yes
+*  Finish - Yes - reboot
 
 It is good to update Raspberry Pi before installing additional componets
     
