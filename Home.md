@@ -72,8 +72,8 @@ Get [Encode Explorer] (http://encode-explorer.siineiolekala.net/) directly from 
 
     wget https://github.com/marekrei/encode-explorer/archive/master.zip
     unzip master
-    sudo cp encode-explorer-master/index.php /var/www/
-    sudo rm /var/www/index.html
+    sudo cp encode-explorer-master/index.php /var/www/html/
+    sudo rm /var/www/html/index.html
 
 modify index.php according to instructions given on [Encode Explorer] (http://encode-explorer.siineiolekala.net/) pages
 
