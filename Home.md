@@ -45,17 +45,17 @@ Configure Raspberry Pi (copy following command if you are not using English keyb
 
 On configuration part 5 use your own settings.
 
-• 1: Expand filesystem
-• 2: Change User Password: "New password"
-• 5: Internationalization Options
-	○ I1: Change Locale: fi-FI.UTF-8 and set it as default
-	○ I2: Change TimeZone: Europe : Helsinki
-	○ I3: Change Keyboard Leyout: Generic 103-key : Other : Finnish : Finnish :Right Alt (AltGr) : No compose key 
-• 6: Enable Camera: <Enable>
-• 9: Advanced Options
-	○ A2: Hostname: raspcam
-	○ A4: SSH: <Enable>
-• <Finish> <Yes>
+* 1: Expand filesystem
+* 2: Change User Password: "New password"
+* 5: Internationalization Options
+ * I1: Change Locale: fi-FI.UTF-8 and set it as default
+ * I2: Change TimeZone: Europe : Helsinki
+ * I3: Change Keyboard Leyout: Generic 103-key : Other : Finnish : Finnish :Right Alt (AltGr) : No compose key 
+* 6: Enable Camera: Enable
+* 9: Advanced Options
+ * A2: Hostname: raspcam
+ * A4: SSH: Enable
+*  Finish - Yes
 
 It is good to update Raspberry Pi before installing additional componets
     
