@@ -1,4 +1,4 @@
-# raspberry-pi-pircam
+raspberry-pi-pircam
 
 ## Raspberry Pi motion detection IR Camera with IR lights
 
