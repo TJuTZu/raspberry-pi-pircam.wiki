@@ -33,6 +33,30 @@ Recordings are stored in /var/www on default configuration, change it if web ser
 
 Instructions and how to install Depian on SD card can be found from [raspberrypi.org] (https://www.raspberrypi.org/downloads/) pages
 
+In this installation I am using _Rasbian Jessie Lite (2015-11-21)_
+
+In this image SSH is enable by default so no Keyboard or display is needed for configuration which can be done directly by connecting Raspberry Pi through SSH.
+
+SSH to raspberrypi, user pi, password raspberry
+
+Configure Raspberry Pi (copy following command if you are not using English keyboard layout, finding "-" could be difficult if you don't know where it is on English keyboards)
+
+    sudo raspi-config
+
+On configuration part 5 use your own settings.
+
+• 1: Expand filesystem
+• 2: Change User Password: "New password"
+• 5: Internationalization Options
+	○ I1: Change Locale: fi-FI.UTF-8 and set it as default
+	○ I2: Change TimeZone: Europe : Helsinki
+	○ I3: Change Keyboard Leyout: Generic 103-key : Other : Finnish : Finnish :Right Alt (AltGr) : No compose key 
+• 6: Enable Camera: <Enable>
+• 9: Advanced Options
+	○ A2: Hostname: raspcam
+	○ A4: SSH: <Enable>
+• <Finish> <Yes>
+
 It is good to update Raspberry Pi before installing additional componets
     
     sudo apt-get update
