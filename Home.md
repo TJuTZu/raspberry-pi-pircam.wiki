@@ -74,8 +74,19 @@ Get [Encode Explorer] (http://encode-explorer.siineiolekala.net/) directly from 
     unzip master
     sudo cp encode-explorer-master/index.php /var/www/html/
     sudo rm /var/www/html/index.html
+    rm master.zip
 
 modify index.php according to instructions given on [Encode Explorer] (http://encode-explorer.siineiolekala.net/) pages
 
     sudo nano /var/www/index.php
 
+### Get raspberry-pi-pircam
+
+    wget https://github.com/TJuTZu/raspberry-pi-pircam/archive/master.zip
+    unzip master
+    cd raspberry-pi-pircam-master
+
+edit raspberry-pi-pircam settings
+
+    nano raspberry-pi-pircam-xlight.ini
+press ctril-x, Yes and Enter to save changes
