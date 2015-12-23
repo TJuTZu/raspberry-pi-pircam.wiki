@@ -50,33 +50,32 @@ To be able to see recorded files trough web apache is needed Install apache:
 
 Currently application saves recorded files by default in /var/www which is created during apache install.
 
-I am using [Encode Explorer] (http://encode-explorer.siineiolekala.net/) to be able to access recorded files with web browser. it needs PHP be installed.
+I am using [Encode Explorer] (http://encode-explorer.siineiolekala.net/) to be able to access recorded files with web browser. To be aobe to use Encode Explorer PHP and PHP image processing needs to be installed.
 
 Install PHP:
-```
-sudo apt-get install php5 libapache2-mod-php5 -y
-```
+
+    sudo apt-get install php5 libapache2-mod-php5 -y
+
 
 Install PHP image prosessing:
-```
-sudo apt-get install php5-gd -y
-```
+
+    sudo apt-get install php5-gd -y
+
 
 Restart apache
-```
-sudo service apache2 restart
-```
+
+    sudo service apache2 restart
+
 Copy encode-explorer into /var/www/cam directory
 
-Get [Encode Explorer] (http://encode-explorer.siineiolekala.net/) directly from git, remove index.html which is no longer needed
+Get [Encode Explorer] (http://encode-explorer.siineiolekala.net/) directly from git, remove index.html from www root since it is no longer needed
 
-```
-wget https://github.com/marekrei/encode-explorer/archive/master.zip
-unzip master
-sudo cp encode-explorer-master/index.php /var/www/
-sudo rm /var/www/index.html
-```
-modify it according to instructions given on Encode Explorer pages
-```
-sudo nano /var/www/index.php
-```
+    wget https://github.com/marekrei/encode-explorer/archive/master.zip
+    unzip master
+    sudo cp encode-explorer-master/index.php /var/www/
+    sudo rm /var/www/index.html
+
+modify index.php according to instructions given on [Encode Explorer] (http://encode-explorer.siineiolekala.net/) pages
+
+    sudo nano /var/www/index.php
+
