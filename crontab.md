@@ -2,8 +2,7 @@
 
 To update dynamic address automatically I am using cron to do it on reboot and every 3 hours. I am using www.dy.fi service for dynamic DNS. That service is available for Finnish users only. There are similar services available and instructions how to use cron with them.
 
-At the end of file add after following line
-> # m h  dom mon dow   command
+At the end of file add 
 
     # set DNS at bootup
     @reboot curl -D - --user xxx@email.fi:password -k https://www.dy.fi/nic/update?hostname=myhostname.dy.fi
