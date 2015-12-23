@@ -2,7 +2,7 @@ To be able to access recorded files from windows machine samba needs to be insta
 
 Install samba
 
-    sudo apt-get install samba samba-common-bin
+    sudo apt-get install samba samba-common-bin -y
 
 Edit sammba configuration
 
