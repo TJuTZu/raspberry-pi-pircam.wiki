@@ -1,5 +1,3 @@
-Welcome to the raspberry-pi-pircam wiki!
-
 # raspberry-pi-pircam
 
 ## Raspberry Pi motion detection IR Camera with IR lights by TJuTZu
@@ -25,7 +23,10 @@ Still work in progress
 ### Schema
 
 Currently this git doesn't contain the description of electronics needed to run 12V IR light.
-Schematic can be found from my [web page] (http://tjutzu.kapsi.fi/wp/raspberry-pi-pircam-2/).
+
+[[https://github.com/TJuTZu/raspberry-pi-pircam/blob/master/raspberry-pi-pircam-xlight.png]]
+
+Schematic can be found also from my [web page] (http://tjutzu.kapsi.fi/wp/raspberry-pi-pircam-2/).
 
 ### Note!
 
@@ -36,22 +37,20 @@ Recordings are stored in /var/www on default configuration, change it if web ser
 Instructions and how to install Depian on SD card can be found from [raspberrypi.org] (https://www.raspberrypi.org/downloads/) pages
 
 It is good to update Raspberry Pi before installing additional componets
-```
-sudo apt-get update
-sudo apt-get upgrade
-```
+    
+    sudo apt-get update
+    sudo apt-get upgrade
+
 Application uses MP4Box to convert recorded .h264 files to .mp4
 
 Install:
 
-```
-sudo apt-get install gpac
-```
+    sudo apt-get install gpac
+
 To be able to see recorded files trough web apache is needed Install apache:
 
-```
-sudo apt-get install apache2 -y
-```
+    sudo apt-get install apache2 -y
+
 Currently application saves recorded files by default in /var/www which is created during apache install.
 
 Good file explorer to use with web server is [Encode Explorer] (http://encode-explorer.siineiolekala.net/) it needs PHP be installed.
