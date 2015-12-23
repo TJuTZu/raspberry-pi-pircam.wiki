@@ -86,7 +86,8 @@ modify index.php according to instructions given on [Encode Explorer] (http://en
 ### Get raspberry-pi-pircam
 
     wget https://github.com/TJuTZu/raspberry-pi-pircam/archive/master.zip
-    unzip master
+    unzip master.zip
+    rm master.zip
     cd raspberry-pi-pircam-master
 
 edit raspberry-pi-pircam settings
