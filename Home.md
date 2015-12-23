@@ -1,17 +1,14 @@
 # raspberry-pi-pircam
 
-## Raspberry Pi motion detection IR Camera with IR lights by TJuTZu
-
-Version 1.7.1
+## Raspberry Pi motion detection IR Camera with IR lights
 
 raspberry-pi-pircam-xlight.py is for controlling Raspberry Pi camera module
 with PIR motion detector with external IR Lights
 
+[[http://tjutzu.kapsi.fi/wp/wp-content/uploads/2015/10/RaspCam10.jpg]]
+
 Camera shoot video as long movement is detected and take image every 10 minutes.
 On application settings is set the reserved free disk space and software takes care it is keps free by removing old recordings.
-
-Still work in progress
-
 
 ### Requirement
 
@@ -53,7 +50,7 @@ To be able to see recorded files trough web apache is needed Install apache:
 
 Currently application saves recorded files by default in /var/www which is created during apache install.
 
-Good file explorer to use with web server is [Encode Explorer] (http://encode-explorer.siineiolekala.net/) it needs PHP be installed.
+I am using [Encode Explorer] (http://encode-explorer.siineiolekala.net/) to be able to access recorded files with web browser. it needs PHP be installed.
 
 Install PHP:
 ```
