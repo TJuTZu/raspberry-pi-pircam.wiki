@@ -95,4 +95,5 @@ edit raspberry-pi-pircam settings
 press ctril-x, Yes and Enter to save changes
 
 Test if everything works
+
     sudo python raspberry-pi-pircam-xlight.py
