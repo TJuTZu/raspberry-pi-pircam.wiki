@@ -8,7 +8,7 @@ with PIR motion detector with external IR Lights
 [[http://tjutzu.kapsi.fi/wp/wp-content/uploads/2015/10/RaspCam10.jpg]]
 
 Camera shoot video as long movement is detected and take image every 10 minutes.
-On application settings is set the reserved free disk space and software takes care it is keps free by removing old recordings.
+On application settings reserved free disk space is set and software takes care it is kept free by removing old recordings.
 
 ### Requirement
 
