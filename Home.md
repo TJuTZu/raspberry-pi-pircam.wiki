@@ -93,3 +93,6 @@ edit raspberry-pi-pircam settings
 
     nano raspberry-pi-pircam-xlight.ini
 press ctril-x, Yes and Enter to save changes
+
+Test if everything works
+    sudo python raspberry-pi-pircam-xlight.py
