@@ -38,9 +38,11 @@ It is good to update Raspberry Pi before installing additional componets
     sudo apt-get update
     sudo apt-get upgrade
 
-Application uses MP4Box to convert recorded .h264 files to .mp4
+Install picamera
+    sudo apt-get install python-picamera
 
-Install:
+Application uses MP4Box to convert recorded .h264 files to .mp4
+Install MP4Box:
 
     sudo apt-get install gpac
 
