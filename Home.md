@@ -83,6 +83,14 @@ modify index.php according to instructions given on [Encode Explorer] (http://en
 
     sudo nano /var/www/index.php
 
+If you would like to get access log first create empty log file
+
+    sudo nano /var/www/html/.log.txt
+
+and set it writable for all
+
+    sudo chmod 766 /var/www/html/.log.txt
+
 ### Get raspberry-pi-pircam
 
     wget https://github.com/TJuTZu/raspberry-pi-pircam/archive/master.zip
