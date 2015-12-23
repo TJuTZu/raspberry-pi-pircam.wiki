@@ -14,14 +14,14 @@ Set "wins support = yes"
 At the end of file add
 
     [RaspCam]
-    comment=RaspCam Share
-    path=/var/www/html
-    browseable=Yes
-    writeable=Yes
-    only guest=no
-    create mask=0777
-    directory mask=0777
-    public=no
+     comment=RaspCam Share
+     path=/var/www/html
+     browseable=Yes
+     writeable=Yes
+     only guest=no
+     create mask=0777
+     directory mask=0777
+     public=no
 
 ctrl-x ...
 
