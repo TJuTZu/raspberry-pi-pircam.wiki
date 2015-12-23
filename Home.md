@@ -113,4 +113,4 @@ and reboot
 
     sudo reboot
 
-I am also using [[cron|crontab]] to update dynamic address periodically and samba share
+I am also using [[cron|crontab]] to update dynamic address periodically and [[samba share|samba-share]]
